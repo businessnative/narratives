@@ -1,0 +1,50 @@
+{
+  "toc": [
+    [
+      "Előszó",
+      9
+    ],
+    [
+      "A füzet a zsebben",
+      15
+    ],
+    [
+      "Leírni, amit csinálsz",
+      41
+    ],
+    [
+      "Szabály vagy döntés",
+      73
+    ],
+    [
+      "Három táblázat, egy igazság",
+      109
+    ],
+    [
+      "Átadni úgy, hogy maradjon",
+      147
+    ],
+    [
+      "Ellenőrzés nélkül",
+      183
+    ],
+    [
+      "Amikor a rendszer is elavul",
+      221
+    ],
+    [
+      "Utószó",
+      279
+    ]
+  ],
+  "sample": 1,
+  "kicker": "Első fejezet",
+  "paras": [
+    "Daniel a harmadik találkozónkon mutatta meg a füzetét. Spirálos, kockás füzet volt, a sarka barnára szívta magát a kávétól, és benne volt a tízfős teaküldő webáruház szinte teljes működése. Melyik futárral mennek a külföldi csomagok, melyik beszállító szállít mindig két nappal később, mint ígéri, melyik vevőnek kell utólag átírni a számláját, mert a rendszer rosszul tölti ki a cégnevet. A füzetet Daniel mindig magánál hordta. Amikor egyszer otthon felejtette, a raktárban fél napig állt a csomagolás.",
+    "Nem ő volt az első ilyen ügyfelem, és nem is az utolsó. Az évek során megtanultam, hogy szinte minden kis cégben van egy ilyen füzet, csak nem mindig papírból. Néha egy táblázat, amelyet egyedül a tulajdonos ért. Néha egy végtelen üzenetváltás, amelynek valamelyik pontján ott van, hogyan kell lezárni a hónapot. A leggyakrabban pedig egyszerűen a tulajdonos feje. Ott lakik a cég valódi működési leírása, és oda senki más nem lát be.",
+    "Ebben önmagában nincs semmi rossz. Egy induló vállalkozásban teljesen ésszerű így dolgozni. Amikor hárman ültök egy szobában, mindenki hallja, mi történik, és minden kérdésre öt másodperc alatt megjön a válasz. A gond később kezdődik, amikor a cég nagyobb lesz a szobánál. Az új munkatárs nem hallja a beszélgetéseket, a régiek pedig már nem emlékeznek, miért csinálnak valamit úgy, ahogy. A kérdések egyre gyakrabban futnak be ugyanahhoz az emberhez.",
+    "Daniel úgy mondta, hogy ő lett a cég ügyfélszolgálata, csak éppen a saját munkatársai felé. Egy átlagos napon harminc-negyven kérdést kapott, többnyire apróságokat, és szinte mindegyikre egyedül ő tudta a választ. Ezért aztán nem ment szabadságra. Két éve nem volt távol egy hétnél tovább, és akkor is minden este felhívta a raktárat.",
+    "Ilyenkor az első ösztönünk az, hogy szoftvert keresünk. Daniel is ezzel jött hozzám, egy listával, amelyen hat programot hasonlított össze. Megértem, mert egy új eszköz kézzelfogható. Lehet róla dönteni, ki lehet fizetni, és utána úgy érezzük, tettünk valamit. Csakhogy egy program nem tudja kitalálni, mi áll a füzetben. Ha a tudás nincs leírva, az új rendszer is ugyanoda vezet vissza, a tulajdonos asztalához.",
+    "Ezért ez a könyv a füzettel kezdődik, a szoftverről csak jóval később lesz szó. Mielőtt bármit átalakítanál, látnod kell, mi van most. Ehhez nem kell semmilyen különleges módszer, csak egy hét, egy jegyzetfüzet és az a hajlandóság, hogy"
+  ]
+}

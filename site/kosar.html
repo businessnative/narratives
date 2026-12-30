@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kosár. Narratives</title>
+<meta name="description" content="A kosarad tartalma.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1F3FB0">
+<link rel="icon" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-root="">
+<a class="skip" href="#tartalom">Ugrás a tartalomra</a>
+<div class="strip"><div class="wrap"><span>15 000 Ft felett ingyenes a szállítás.</span><a href="klub.html">Narratives Klub, havonta egy könyv</a></div></div>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="Narratives, főoldal"><b>Narratives</b><i></i><span>Üzleti könyvek<br>vállalkozóknak</span></a>
+  <nav class="nav" aria-label="Fő menü"><a href="konyvek.html">Könyvek</a><a href="klub.html">Klub</a><a href="cegeknek.html">Cégeknek</a><a href="rolunk.html">Rólunk</a><a href="segitseg.html">Segítség</a><a href="polcom.html">Polcom</a></nav>
+  <div class="top__right">
+    <button type="button" class="cartbtn" aria-label="Kosár"><span>Kosár</span><b>0</b></button>
+    <button type="button" class="burger" aria-label="Menü" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</div></header>
+<main id="tartalom">
+<div class="wrap pagehead">
+  <span class="box">Kosár</span>
+  <h1 class="h1">A kosarad</h1>
+</div>
+<div class="wrap checkout" data-cartpage style="padding-bottom:clamp(72px,9vw,132px)">
+  <div>
+    <div data-cartlist></div>
+    <form data-needs-items data-demo="A Narratives kitalált bolt, ez az oldal csak bemutató. Semmi nincs bekötve, az űrlap nem küld el adatot. Az éles oldalon innen a fizetés következne." novalidate style="margin-top:48px">
+      <h2 class="h3" style="margin-bottom:16px;color:var(--cobalt)">Szállítás</h2>
+      <div class="ship"><label><input type="radio" name="szallitas" value="csomagpont" checked><span><b>Csomagpont vagy csomagautomata</b><small>1–3 munkanap</small></span><em data-shipcost="csomagpont"></em></label><label><input type="radio" name="szallitas" value="futar"><span><b>Futár</b><small>Házhoz vagy munkahelyre, 1–3 munkanap</small></span><em data-shipcost="futar"></em></label></div>
+      <p class="note" style="margin-top:12px" data-eta-cart></p>
+      <h2 class="h3" style="margin:40px 0 16px;color:var(--cobalt)">Adataid</h2>
+      <div class="form">
+        <label class="field"><span>Vezetéknév</span><input type="text" autocomplete="family-name" required></label>
+        <label class="field"><span>Keresztnév</span><input type="text" autocomplete="given-name" required></label>
+        <label class="field"><span>E-mail-cím</span><input type="email" autocomplete="email" required></label>
+        <label class="field"><span>Telefonszám</span><input type="tel" autocomplete="tel" placeholder="+36 30 000 0000"></label>
+        <label class="field"><span>Irányítószám</span><input type="text" inputmode="numeric" autocomplete="postal-code" required></label>
+        <label class="field"><span>Település</span><input type="text" autocomplete="address-level2" required></label>
+        <label class="field full"><span>Utca, házszám</span><input type="text" autocomplete="street-address" required></label>
+        <label class="field full"><span>Cégnév és adószám, ha a cég nevére kéred a számlát</span><input type="text" autocomplete="organization"></label>
+        <div class="full gift">
+          <label class="check"><input type="checkbox" data-gift><span><b>Ajándékba küldöm</b></span></label>
+          <div class="form gift__body" data-gift-body hidden>
+            <label class="field"><span>A megajándékozott neve</span><input type="text" autocomplete="off"></label>
+            <label class="field"><span>Irányítószáma</span><input type="text" inputmode="numeric" autocomplete="off"></label>
+            <label class="field"><span>Települése</span><input type="text" autocomplete="off"></label>
+            <label class="field"><span>Utca, házszám</span><input type="text" autocomplete="off"></label>
+            <label class="field full"><span>Üzenet a kártyára</span><textarea rows="3" maxlength="240" placeholder="Néhány sor, amelyet kézzel írt kártyán teszünk a könyv mellé."></textarea></label>
+          </div>
+        </div>
+        <label class="check full"><input type="checkbox" required><span>Elfogadom az adatkezelési tájékoztatót és az ÁSZF-et.</span></label>
+        <div class="full"><button class="btn" type="submit">Tovább a fizetéshez</button></div>
+        <p class="formmsg full" role="status"></p>
+      </div>
+    </form>
+  </div>
+  <aside class="panel checkout__sum" data-needs-items>
+    <h2 class="h3" style="margin-bottom:18px;color:var(--cobalt)">Összesítő</h2>
+    <div class="sum sum--s"><span data-sum="count"></span><span data-sum="sub"></span></div>
+    <div class="sum sum--s" style="margin-top:8px"><span>Szállítás</span><span data-sum="ship"></span></div>
+    <div class="sum" style="margin-top:18px;padding-top:18px;border-top:1.5px solid var(--cobalt)"><span>Összesen</span><span data-sum="total"></span></div>
+    <p class="note" style="margin-top:18px">Bankkártyával fizethetsz. A rendelés után visszaigazoló e-mailt küldünk, a könyvet pedig 14 napon belül indoklás nélkül visszaküldheted. <a href="segitseg.html">Részletek</a></p>
+  </aside>
+</div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="foot__grid">
+    <div>
+      <a class="logo" href="index.html" aria-label="Narratives, főoldal"><b>Narratives</b><i></i><span>Üzleti könyvek<br>vállalkozóknak</span></a>
+      <p class="foot__say">Könyvek, amelyekből új gondolatok születnek.</p>
+    </div>
+    <div>
+      <h2>Oldalak</h2>
+      <ul><li><a href="konyvek.html">Könyvek</a></li><li><a href="klub.html">Klub</a></li><li><a href="cegeknek.html">Cégeknek</a></li><li><a href="rolunk.html">Rólunk</a></li><li><a href="segitseg.html">Segítség</a></li><li><a href="polcom.html">Polcom</a></li><li><a href="kosar.html">Kosár</a></li></ul>
+    </div>
+    <div>
+      <h2>Témák</h2>
+      <ul><li><a href="konyvek.html?tema=vallalkozas">Vállalkozásépítés</a></li><li><a href="konyvek.html?tema=vezetes">Vezetés</a></li><li><a href="konyvek.html?tema=penzugy">Pénzügy</a></li><li><a href="konyvek.html?tema=ertekesites">Értékesítés és márka</a></li><li><a href="konyvek.html?tema=onfejlesztes">Önfejlesztés</a></li><li><a href="konyvek.html?tema=mukodes">Működés és rendszerek</a></li></ul>
+    </div>
+    <div>
+      <h2>Kapcsolat</h2>
+      <p>Ha a rendelésedről, egy csapatcsomagról vagy egy könyvről kérdeznél, írj a <a href="mailto:hello@narratives.example">hello@narratives.example</a> címre.</p>
+      <p style="margin-top:14px"><a href="segitseg.html#szallitas">Szállítás</a> / <a href="segitseg.html#visszakuldes">Visszaküldés</a> / <a href="segitseg.html#kerdesek">Gyakori kérdések</a></p>
+    </div>
+  </div>
+  <p class="foot__big" aria-hidden="true">Narratives</p>
+  <div class="foot__base">
+    <span>A Narratives kitalált bolt, ez az oldal csak bemutató. A könyvek, a szerzők, a borítók, az árak és a leírások mind kitaláltak, a rendelés és a fizetés nincs bekötve.</span>
+  </div>
+</div></footer>
+<aside class="drawer" aria-label="Kosár">
+  <div class="drawer__bg"></div>
+  <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Kosár">
+    <div class="drawer__head"><h2>Kosár</h2><button type="button" class="drawer__x" data-close>Bezárás</button></div>
+    <div class="drawer__items"></div>
+    <div class="drawer__foot"></div>
+  </div>
+</aside>
+<div class="sheet" role="dialog" aria-modal="true" aria-label="A könyv részletei">
+  <button type="button" class="sheet__close">Bezárás</button>
+  <div class="sheet__brand lbl" aria-hidden="true">Narratives<i></i>Üzleti könyvek vállalkozóknak</div>
+  <div class="sheet__grid">
+    <div class="sheet__txt">
+      <div class="m"><span class="box" data-s="lbl"></span></div>
+      <div class="m"><p class="sheet__author" data-s="author"></p></div>
+      <div class="m"><h2 class="sheet__title" data-s="title"></h2></div>
+      <div class="m"><p class="sheet__sub" data-s="sub"></p></div>
+      <div class="m"><p class="sheet__meta"><span class="price" data-s="price"></span><span class="stock" data-s="stock"></span></p></div>
+      <div class="m"><p class="sheet__facts" data-s="facts"></p></div>
+      <div class="m"><p class="sheet__lead" data-s="lead"></p></div>
+      <div class="m"><p class="sheet__act"><button type="button" class="btn" data-s="add" data-add="">Kosárba teszem</button><a class="btn btn--line" data-s="page" href="konyvek.html">Belelapozok</a></p></div>
+    </div>
+    <div class="sheet__fig">
+      <svg viewBox="0 0 1090 988" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <filter id="ink" filterUnits="userSpaceOnUse" x="-300" y="-300" width="1690" height="1588">
+            <feTurbulence type="fractalNoise" baseFrequency=".011" numOctaves="3" seed="7" result="n"/>
+            <feDisplacementMap in="SourceGraphic" in2="n" scale="120" xChannelSelector="R" yChannelSelector="G"/>
+          </filter>
+          <mask id="inkmask" maskUnits="userSpaceOnUse" x="-200" y="-200" width="1490" height="1388"><g filter="url(#ink)" fill="#fff"><circle cx="350" cy="360" r="0"/><circle cx="780" cy="650" r="0"/><circle cx="570" cy="130" r="0"/><circle cx="210" cy="830" r="0"/><circle cx="920" cy="270" r="0"/><circle cx="600" cy="940" r="0"/><circle cx="530" cy="510" r="0"/></g></mask>
+        </defs>
+        <image data-s="img" mask="url(#inkmask)" x="0" y="0" width="1090" height="988" preserveAspectRatio="xMidYMid meet"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cur" aria-hidden="true"><i class="cur__ring"></i><i class="cur__dot"></i><span class="cur__txt"><span>Belenézek</span></span></div>
+<script src="assets/js/data.js"></script><script src="assets/js/site.js"></script><script src="assets/js/sheet.js"></script>
+</body>
+</html>

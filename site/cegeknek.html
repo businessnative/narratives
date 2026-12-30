@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cégeknek. Narratives</title>
+<meta name="description" content="Csapatcsomag üzleti könyvekből, mennyiségi kedvezménnyel és kalkulátorral.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1F3FB0">
+<link rel="icon" href="assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-root="">
+<a class="skip" href="#tartalom">Ugrás a tartalomra</a>
+<div class="strip"><div class="wrap"><span>15 000 Ft felett ingyenes a szállítás.</span><a href="klub.html">Narratives Klub, havonta egy könyv</a></div></div>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html" aria-label="Narratives, főoldal"><b>Narratives</b><i></i><span>Üzleti könyvek<br>vállalkozóknak</span></a>
+  <nav class="nav" aria-label="Fő menü"><a href="konyvek.html">Könyvek</a><a href="klub.html">Klub</a><a href="cegeknek.html" aria-current=page>Cégeknek</a><a href="rolunk.html">Rólunk</a><a href="segitseg.html">Segítség</a><a href="polcom.html">Polcom</a></nav>
+  <div class="top__right">
+    <button type="button" class="cartbtn" aria-label="Kosár"><span>Kosár</span><b>0</b></button>
+    <button type="button" class="burger" aria-label="Menü" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</div></header>
+<main id="tartalom">
+<div class="wrap pagehead">
+  <span class="box">Cégeknek</span>
+  <h1 class="h1">Egy könyv az egész csapatnak</h1>
+  <p class="lede">Tíz példánytól mennyiségi kedvezményt adunk. Válaszd ki a könyvet, add meg a létszámot, és máris látod, mennyibe kerül.</p>
+  <div class="tiers" style="max-width:640px"><div><b>10%</b><span>10 példánytól</span></div><div><b>15%</b><span>25 példánytól</span></div><div><b>20%</b><span>50 példánytól</span></div></div>
+</div>
+<div class="wrap split" id="igeny" style="padding-bottom:clamp(56px,7vw,104px)">
+  <div class="panel" data-team>
+    <h2 class="h3" style="margin-bottom:18px;color:var(--cobalt)">Mennyibe kerül?</h2>
+    <div class="form">
+      <label class="field full"><span>Könyv</span><select data-team-book><option value="lassu-penz">Tomás Ibarra, Lassú pénz</option><option value="az-ar-batorsaga">Jonah Whitcombe, Az ár bátorsága</option><option value="csendes-novekedes">Clara Holmberg, Csendes növekedés</option><option value="a-visszatero-vevo">Tóth Gergely Márk, A visszatérő vevő</option><option value="az-elso-tiz-munkatars">Élise Fournier, Az első tíz munkatárs</option><option value="lassu-dontesek">Martin Achterberg, Lassú döntések</option><option value="minden-hetfo">Somogyi Péter, Minden hétfő</option><option value="terkep-a-kaoszhoz">Priya Ramanathan, Térkép a káoszhoz</option><option value="igeret-es-teljesites">Szentgyörgyi Réka, Ígéret és teljesítés</option><option value="merleg-es-szandek">Barta Eszter, Mérleg és szándék</option><option value="vezetni-tanulni">Mészáros Lilla, Vezetni tanulni</option><option value="zajban-is-tisztan">Ingrid Solberg, Zajban is tisztán</option><option value="a-nulladik-ugyfel">Varga Ádám, A nulladik ügyfél</option><option value="figyelem-mint-toke">Lantos Nóra, Figyelem mint tőke</option><option value="tiszta-szamok">Katrin Bergmann, Tiszta számok</option><option value="a-masodik-ev">Fehér Bálint, A második év</option><option value="harom-ugyfel-eleg">Kovács-Halmi Dániel, Három ügyfél elég</option><option value="ures-naptar">Csonka Petra, Üres naptár</option></select></label>
+      <label class="field"><span>Példányszám</span><input type="number" min="1" max="500" value="12" inputmode="numeric" data-team-qty></label>
+    </div>
+    <div class="sum sum--s" style="margin-top:22px"><span data-team-count></span><span data-team-sub></span></div>
+    <div class="sum sum--s" style="margin-top:8px"><span>Mennyiségi kedvezmény</span><span data-team-off></span></div>
+    <div class="sum sum--s" style="margin-top:8px"><span>Szállítás futárral</span><span data-team-ship></span></div>
+    <div class="sum" style="margin-top:18px;padding-top:18px;border-top:1.5px solid var(--cobalt)"><span>Összesen</span><span data-team-total></span></div>
+    <p class="note" style="margin-top:16px" data-team-note></p>
+  </div>
+  <form data-demo="A Narratives kitalált bolt, ez az oldal csak bemutató. Semmi nincs bekötve, az űrlap nem küld el adatot." novalidate>
+    <h2 class="h3" style="margin-bottom:18px;color:var(--cobalt)">Ajánlatot kérek</h2>
+    <div class="form">
+      <label class="field full"><span>Cég neve</span><input type="text" autocomplete="organization" required></label>
+      <label class="field"><span>Adószám</span><input type="text" autocomplete="off"></label>
+      <label class="field"><span>Kapcsolattartó e-mail-címe</span><input type="email" autocomplete="email" required></label>
+      <label class="field full"><span>Megjegyzés</span><textarea rows="3" placeholder="Melyik csapatnak és mikorra lenne rá szükség?"></textarea></label>
+      <label class="check full"><input type="checkbox" checked><span>Átutalással fizetnénk, a cég nevére kiállított számlával.</span></label>
+      <div class="full"><button class="btn" type="submit">Elküldöm</button></div>
+      <p class="formmsg full" role="status"></p>
+    </div>
+  </form>
+</div>
+<section class="sec sec--paper"><div class="wrap">
+  <div class="sec__head"><div><span class="box">Csapatcsomag</span><h2 class="h2">Ami egy csapatcsomaggal jár</h2></div></div>
+  <div class="ideas" data-stagger><div><h3 class="h3">Számla a cég nevére</h3><p>A számlát a cég adataival állítjuk ki, átutalással és 8 napos fizetési határidővel.</p></div><div><h3 class="h3">Kísérőlevél a csapatnak</h3><p>Néhány sor tőled, amelyet minden példány mellé beteszünk, hogy a kollégák tudják, miért kapják a könyvet.</p></div><div><h3 class="h3">Beszélgetőkérdések</h3><p>Egy oldalnyi kérdés a könyvhöz, hogy a csapatmegbeszélésen ne csak arról essen szó, ki hol tart vele.</p></div><div><h3 class="h3">Üdvözlőcsomag</h3><p>Három könyv, amelyet minden új munkatárs megkap az első napján. Mi összeállítjuk, te jóváhagyod.</p></div></div>
+</div></section>
+<section class="sec" id="valogatasok"><div class="wrap">
+  <div class="sec__head"><div><span class="box">Válogatások</span><h2 class="h2">Ha nem tudod, hol kezdd</h2>
+    <p class="lede" style="margin-top:16px">Egy-egy élethelyzetre előre összeállított csomagok, a könyvek szokásos árán.</p></div></div>
+  <div class="bundles" data-stagger><article class="bundle">
+      <div class="bundle__covers" aria-hidden="true"><i style="background-image:url(assets/img/covers/a-nulladik-ugyfel.webp)" title="A nulladik ügyfél"></i><i style="background-image:url(assets/img/covers/a-masodik-ev.webp)" title="A második év"></i><i style="background-image:url(assets/img/covers/merleg-es-szandek.webp)" title="Mérleg és szándék"></i><i style="background-image:url(assets/img/covers/az-ar-batorsaga.webp)" title="Az ár bátorsága"></i></div>
+      <h3 class="h3">Első vállalkozásom</h3>
+      <p class="bundle__say">Négy könyv az indulás első két évére.</p>
+      <p class="bundle__list">A nulladik ügyfél, A második év, Mérleg és szándék, Az ár bátorsága</p>
+      <p class="bundle__buy"><span class="price">4 könyv, 22 460 Ft</span><button type="button" class="btn btn--sm" data-addmany="a-nulladik-ugyfel,a-masodik-ev,merleg-es-szandek,az-ar-batorsaga">Mindet a kosárba</button></p>
+    </article><article class="bundle">
+      <div class="bundle__covers" aria-hidden="true"><i style="background-image:url(assets/img/covers/vezetni-tanulni.webp)" title="Vezetni tanulni"></i><i style="background-image:url(assets/img/covers/lassu-dontesek.webp)" title="Lassú döntések"></i><i style="background-image:url(assets/img/covers/az-elso-tiz-munkatars.webp)" title="Az első tíz munkatárs"></i><i style="background-image:url(assets/img/covers/minden-hetfo.webp)" title="Minden hétfő"></i></div>
+      <h3 class="h3">Új vezetőknek</h3>
+      <p class="bundle__say">Az első kinevezéstől az első saját csapatig.</p>
+      <p class="bundle__list">Vezetni tanulni, Lassú döntések, Az első tíz munkatárs, Minden hétfő</p>
+      <p class="bundle__buy"><span class="price">4 könyv, 22 960 Ft</span><button type="button" class="btn btn--sm" data-addmany="vezetni-tanulni,lassu-dontesek,az-elso-tiz-munkatars,minden-hetfo">Mindet a kosárba</button></p>
+    </article><article class="bundle">
+      <div class="bundle__covers" aria-hidden="true"><i style="background-image:url(assets/img/covers/figyelem-mint-toke.webp)" title="Figyelem mint tőke"></i><i style="background-image:url(assets/img/covers/zajban-is-tisztan.webp)" title="Zajban is tisztán"></i><i style="background-image:url(assets/img/covers/ures-naptar.webp)" title="Üres naptár"></i></div>
+      <h3 class="h3">Tiszta fej</h3>
+      <p class="bundle__say">Három könyv arról, hová megy el a figyelmed és az időd.</p>
+      <p class="bundle__list">Figyelem mint tőke, Zajban is tisztán, Üres naptár</p>
+      <p class="bundle__buy"><span class="price">3 könyv, 15 670 Ft</span><button type="button" class="btn btn--sm" data-addmany="figyelem-mint-toke,zajban-is-tisztan,ures-naptar">Mindet a kosárba</button></p>
+    </article></div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="foot__grid">
+    <div>
+      <a class="logo" href="index.html" aria-label="Narratives, főoldal"><b>Narratives</b><i></i><span>Üzleti könyvek<br>vállalkozóknak</span></a>
+      <p class="foot__say">Könyvek, amelyekből új gondolatok születnek.</p>
+    </div>
+    <div>
+      <h2>Oldalak</h2>
+      <ul><li><a href="konyvek.html">Könyvek</a></li><li><a href="klub.html">Klub</a></li><li><a href="cegeknek.html">Cégeknek</a></li><li><a href="rolunk.html">Rólunk</a></li><li><a href="segitseg.html">Segítség</a></li><li><a href="polcom.html">Polcom</a></li><li><a href="kosar.html">Kosár</a></li></ul>
+    </div>
+    <div>
+      <h2>Témák</h2>
+      <ul><li><a href="konyvek.html?tema=vallalkozas">Vállalkozásépítés</a></li><li><a href="konyvek.html?tema=vezetes">Vezetés</a></li><li><a href="konyvek.html?tema=penzugy">Pénzügy</a></li><li><a href="konyvek.html?tema=ertekesites">Értékesítés és márka</a></li><li><a href="konyvek.html?tema=onfejlesztes">Önfejlesztés</a></li><li><a href="konyvek.html?tema=mukodes">Működés és rendszerek</a></li></ul>
+    </div>
+    <div>
+      <h2>Kapcsolat</h2>
+      <p>Ha a rendelésedről, egy csapatcsomagról vagy egy könyvről kérdeznél, írj a <a href="mailto:hello@narratives.example">hello@narratives.example</a> címre.</p>
+      <p style="margin-top:14px"><a href="segitseg.html#szallitas">Szállítás</a> / <a href="segitseg.html#visszakuldes">Visszaküldés</a> / <a href="segitseg.html#kerdesek">Gyakori kérdések</a></p>
+    </div>
+  </div>
+  <p class="foot__big" aria-hidden="true">Narratives</p>
+  <div class="foot__base">
+    <span>A Narratives kitalált bolt, ez az oldal csak bemutató. A könyvek, a szerzők, a borítók, az árak és a leírások mind kitaláltak, a rendelés és a fizetés nincs bekötve.</span>
+  </div>
+</div></footer>
+<aside class="drawer" aria-label="Kosár">
+  <div class="drawer__bg"></div>
+  <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Kosár">
+    <div class="drawer__head"><h2>Kosár</h2><button type="button" class="drawer__x" data-close>Bezárás</button></div>
+    <div class="drawer__items"></div>
+    <div class="drawer__foot"></div>
+  </div>
+</aside>
+<div class="sheet" role="dialog" aria-modal="true" aria-label="A könyv részletei">
+  <button type="button" class="sheet__close">Bezárás</button>
+  <div class="sheet__brand lbl" aria-hidden="true">Narratives<i></i>Üzleti könyvek vállalkozóknak</div>
+  <div class="sheet__grid">
+    <div class="sheet__txt">
+      <div class="m"><span class="box" data-s="lbl"></span></div>
+      <div class="m"><p class="sheet__author" data-s="author"></p></div>
+      <div class="m"><h2 class="sheet__title" data-s="title"></h2></div>
+      <div class="m"><p class="sheet__sub" data-s="sub"></p></div>
+      <div class="m"><p class="sheet__meta"><span class="price" data-s="price"></span><span class="stock" data-s="stock"></span></p></div>
+      <div class="m"><p class="sheet__facts" data-s="facts"></p></div>
+      <div class="m"><p class="sheet__lead" data-s="lead"></p></div>
+      <div class="m"><p class="sheet__act"><button type="button" class="btn" data-s="add" data-add="">Kosárba teszem</button><a class="btn btn--line" data-s="page" href="konyvek.html">Belelapozok</a></p></div>
+    </div>
+    <div class="sheet__fig">
+      <svg viewBox="0 0 1090 988" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <filter id="ink" filterUnits="userSpaceOnUse" x="-300" y="-300" width="1690" height="1588">
+            <feTurbulence type="fractalNoise" baseFrequency=".011" numOctaves="3" seed="7" result="n"/>
+            <feDisplacementMap in="SourceGraphic" in2="n" scale="120" xChannelSelector="R" yChannelSelector="G"/>
+          </filter>
+          <mask id="inkmask" maskUnits="userSpaceOnUse" x="-200" y="-200" width="1490" height="1388"><g filter="url(#ink)" fill="#fff"><circle cx="350" cy="360" r="0"/><circle cx="780" cy="650" r="0"/><circle cx="570" cy="130" r="0"/><circle cx="210" cy="830" r="0"/><circle cx="920" cy="270" r="0"/><circle cx="600" cy="940" r="0"/><circle cx="530" cy="510" r="0"/></g></mask>
+        </defs>
+        <image data-s="img" mask="url(#inkmask)" x="0" y="0" width="1090" height="988" preserveAspectRatio="xMidYMid meet"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cur" aria-hidden="true"><i class="cur__ring"></i><i class="cur__dot"></i><span class="cur__txt"><span>Belenézek</span></span></div>
+<script src="assets/js/data.js"></script><script src="assets/js/site.js"></script><script src="assets/js/sheet.js"></script>
+</body>
+</html>
